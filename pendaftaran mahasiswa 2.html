@@ -1,0 +1,88 @@
+<body style="background-color:navy; font-family:Arial, sans-serif; margin:20px;">
+
+    <h1 style="text-align:center; color:black;">
+        Formulir Pendaftaran Mahasiswa Baru
+    </h1>
+
+    <img src="https://www.inventory.stitek.ac.id/assets/images/stitek.png"
+         alt="Logo Kampus"
+         style="display:block; margin:auto; width:120px;">
+
+    <form style="background-color:royalblue; padding:20px; border:1px solid navy; border-radius:8px;
+                width:500px; margin:20px auto;">
+
+        <fieldset style="margin-bottom:15px;">
+            <legend><b>Data Pribadi</b></legend>
+
+            <label for="nama">Nama Lengkap:</label><br>
+            <input type="text"
+                   id="nama"
+                   name="nama"
+                   placeholder="Masukkan nama lengkap"
+                   required
+                   style="width:100%; padding:8px; margin-top:5px;">
+            <br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="contoh@email.com"
+                   required
+                   style="width:100%; padding:8px; margin-top:5px;">
+        </fieldset>
+
+        <fieldset style="margin-bottom:15px;">
+            <legend><b>Jenis Kelamin</b></legend>
+
+            <input type="radio" id="pria" name="jk" required>
+            <label for="pria">Pria</label>
+
+            <input type="radio" id="wanita" name="jk">
+            <label for="wanita">Wanita</label>
+        </fieldset>
+
+        <fieldset style="margin-bottom:15px;">
+            <legend><b>Hobi</b></legend>
+
+            <input type="checkbox" id="membaca">
+            <label for="membaca">Membaca</label><br>
+
+            <input type="checkbox" id="olahraga">
+            <label for="olahraga">Olahraga</label><br>
+
+            <input type="checkbox" id="musik">
+            <label for="musik">Musik</label>
+        </fieldset>
+
+        <fieldset style="margin-bottom:15px;">
+            <legend><b>Jurusan</b></legend>
+
+            <select style="width:100%; padding:8px;">
+                <option>Teknik Informatika</option>
+                <option>Manajemen</option>
+                <option>Akuntansi</option>
+            </select>
+        </fieldset>
+
+        <fieldset style="margin-bottom:15px;">
+            <legend><b>Alamat Lengkap</b></legend>
+
+            <textarea rows="4"
+                      style="width:100%; padding:8px;"
+                      placeholder="Masukkan alamat lengkap"></textarea>
+        </fieldset>
+
+        <input type="submit"
+               value="Daftar"
+               style="background-color:powderblue; color:cornflowerblue; border:none; padding:10px 20px;
+               cursor:pointer; border-radius:5px;">
+    </form>
+
+    <p style="text-align:center;">
+        <a href="https://www.kampus.ac.id">
+            Informasi Kampus
+        </a>
+    </p>
+
+</body>
